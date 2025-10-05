@@ -1,0 +1,28 @@
+<div class="container">
+  <h1>Student List</h1>
+  <a routerLink="/add-student" class="btn btn-primary">Add Student</a>
+
+  <table class="table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Age</th>
+        <th>Course</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let student of students">
+        <td>{{ student.name }}</td>
+        <td>{{ student.email }}</td>
+        <td>{{ student.age }}</td>
+        <td>{{ student.course }}</td>
+        <td>
+          <a [routerLink]="['/edit-student', student._id]" class="btn btn-sm btn-warning">Edit</a>
+          <button (click)="deleteStudent(student._id!)" class="btn btn-sm btn-danger">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

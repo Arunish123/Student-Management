@@ -1,0 +1,23 @@
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ccc;
+}
+
+th {
+  background: #f4f4f4;
+}
+
+button, a.btn {
+  margin-right: 5px;
+}

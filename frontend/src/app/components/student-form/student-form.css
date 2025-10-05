@@ -1,0 +1,12 @@
+.container {
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+button {
+  margin-right: 10px;
+}
